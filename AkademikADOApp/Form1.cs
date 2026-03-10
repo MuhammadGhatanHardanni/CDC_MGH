@@ -13,6 +13,7 @@ namespace AkademikADOApp
 {
     public partial class Form1 : Form
     {
+        string connString = "Data Source=LAPTOP-VL5SDNPR\\GHATANHARDANNI; Initial Catalog=DBAkademikADO; Integrated Security=True";
         public Form1()
         {
             InitializeComponent();
@@ -24,6 +25,11 @@ namespace AkademikADOApp
         }
 
         private void button2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
         {
 
         }
