@@ -13,24 +13,40 @@ namespace AkademikADOApp
 {
     public partial class Form1 : Form
     {
+        // Variabel Connection String dan SqlConnection
         string connString = "Data Source=LAPTOP-VL5SDNPR\\GHATANHARDANNI; Initial Catalog=DBAkademikADO; Integrated Security=True";
         SqlConnection conn;
+
         public Form1()
         {
             InitializeComponent();
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        // --- Event untuk Tombol Connect Database ---
+        private void btnConnect_Click(object sender, EventArgs e)
         {
-
+            try
+            {
+                
+            }
+            catch (Exception ex)
+            {
+                
+            }
         }
 
-        private void button2_Click(object sender, EventArgs e)
+        // --- Event untuk Tombol Disconnect Database ---
+        private void btnDisconnect_Click(object sender, EventArgs e)
         {
-
+         
         }
 
         private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void LblStatus_Click(object sender, EventArgs e)
         {
 
         }
