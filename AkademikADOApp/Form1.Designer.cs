@@ -40,7 +40,7 @@
             this.LblStatus.Name = "LblStatus";
             this.LblStatus.Size = new System.Drawing.Size(44, 16);
             this.LblStatus.TabIndex = 0;
-            this.LblStatus.Text = "label1";
+            this.LblStatus.Text = "Status";
             // 
             // btnConnect
             // 
