@@ -41,7 +41,19 @@ namespace AkademikADOApp
         // --- Event untuk Tombol Disconnect Database ---
         private void btnDisconnect_Click(object sender, EventArgs e)
         {
-         
+            try
+            {
+                if (conn != null && conn.State == System.Data.ConnectionState.Open)
+                {
+                    conn.Close();
+                    lblStatus.Text = "Status : Database Disconnected";
+                    MessageBox.Show("Koneksi database berhasil diputus!");
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Gagal memutus koneksi : " + ex.Message);
+            }
         }
 
         private void Form1_Load(object sender, EventArgs e)
