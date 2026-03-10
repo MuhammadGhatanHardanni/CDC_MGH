@@ -34,7 +34,7 @@ namespace AkademikADOApp
             }
             catch (Exception ex)
             {
-                
+                MessageBox.Show("Koneksi gagal : " + ex.Message);
             }
         }
 
