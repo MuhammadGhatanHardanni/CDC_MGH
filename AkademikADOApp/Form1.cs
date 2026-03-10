@@ -14,6 +14,7 @@ namespace AkademikADOApp
     public partial class Form1 : Form
     {
         string connString = "Data Source=LAPTOP-VL5SDNPR\\GHATANHARDANNI; Initial Catalog=DBAkademikADO; Integrated Security=True";
+        SqlConnection conn;
         public Form1()
         {
             InitializeComponent();
