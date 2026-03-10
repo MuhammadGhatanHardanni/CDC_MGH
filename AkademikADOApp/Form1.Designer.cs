@@ -36,7 +36,7 @@
             // lblStatus
             // 
             this.lblStatus.AutoSize = true;
-            this.lblStatus.Location = new System.Drawing.Point(342, 118);
+            this.lblStatus.Location = new System.Drawing.Point(398, 122);
             this.lblStatus.Name = "lblStatus";
             this.lblStatus.Size = new System.Drawing.Size(44, 16);
             this.lblStatus.TabIndex = 0;
@@ -47,7 +47,7 @@
             // 
             this.btnConnect.Location = new System.Drawing.Point(150, 227);
             this.btnConnect.Name = "btnConnect";
-            this.btnConnect.Size = new System.Drawing.Size(123, 58);
+            this.btnConnect.Size = new System.Drawing.Size(153, 55);
             this.btnConnect.TabIndex = 1;
             this.btnConnect.Text = "Connect Database";
             this.btnConnect.UseVisualStyleBackColor = true;
@@ -55,9 +55,9 @@
             // 
             // btnDisconnect
             // 
-            this.btnDisconnect.Location = new System.Drawing.Point(548, 227);
+            this.btnDisconnect.Location = new System.Drawing.Point(506, 227);
             this.btnDisconnect.Name = "btnDisconnect";
-            this.btnDisconnect.Size = new System.Drawing.Size(103, 58);
+            this.btnDisconnect.Size = new System.Drawing.Size(132, 55);
             this.btnDisconnect.TabIndex = 2;
             this.btnDisconnect.Text = "Disconnect Database";
             this.btnDisconnect.UseVisualStyleBackColor = true;
